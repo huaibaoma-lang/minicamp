@@ -20,12 +20,36 @@ section.category{padding:58px 0;border-bottom:1px solid var(--line);scroll-margi
 footer{background:#102e25;color:#dce7dd;padding:34px 0;text-align:center;font-size:13px}
 @media(max-width:760px){.links{gap:12px;font-size:12px}.links a:nth-child(2),.links a:nth-child(3){display:none}.hero{padding:52px 0}.grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:8px}.sourcing{align-items:flex-start}.sourcing img{width:150px;height:130px}}
 @media(max-width:500px){.grid{grid-template-columns:1fr}.container{width:min(100% - 28px,1160px)}.brand{font-size:20px}.card img{height:230px}.sourcing{display:block}.sourcing img{width:100%;height:180px;margin-bottom:16px}}
+
+.stove-showcase{display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center;background:#f7f6f0;border:1px solid #e5e8e1;border-radius:10px;padding:22px}
+.stove-visual>img{height:430px;border-radius:7px;background:#e9ece5}
+.stove-thumbs{display:flex;gap:10px;margin-top:12px}
+.thumb-label{flex:1;text-align:center;background:#fff;border:1px solid #e5e8e1;border-radius:4px;padding:10px 6px;color:#183d32;font-size:12px;font-weight:700}
+.stove-copy h3{font:800 clamp(26px,3vw,36px)/1.15 Manrope;color:#183d32;margin:15px 0 12px}
+.stove-lead{color:#68736c;font-size:14px;line-height:1.8}
+.color-options{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0}
+.color-options span{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#34453a}
+.swatch{width:17px;height:17px;border-radius:50%;display:inline-block;border:1px solid #cbd2ca}
+.swatch.silver{background:linear-gradient(135deg,#f7f7f4,#aeb5b2)}
+.swatch.copper{background:linear-gradient(135deg,#d9a078,#8e4f30)}
+.swatch.gold{background:linear-gradient(135deg,#f3d78c,#b78a31)}
+.stove-benefits{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 26px}
+.stove-benefits div{border-top:1px solid #dce2d9;padding-top:10px}
+.stove-benefits b{display:block;font:700 13px Manrope;color:#183d32}
+.stove-benefits small{display:block;color:#68736c;font-size:11px;margin-top:3px}
+.stove-scene{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:center;margin:24px 0 34px;padding:24px;background:#eef2eb;border-radius:8px}
+.stove-scene h3{font:800 23px/1.25 Manrope;color:#183d32;margin:8px 0}
+.stove-scene p{font-size:13px;color:#68736c;margin:0}
+.stove-scene img{height:210px;border-radius:5px}
+.stove-other{grid-template-columns:repeat(2,1fr)}
+@media(max-width:760px){.stove-showcase,.stove-scene{grid-template-columns:1fr}.stove-visual>img{height:300px}.stove-scene img{height:190px}}
+
 </style>
 </head>
 <body>
 <header><div class="container nav"><a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 72 48"><path d="M3 43 25 7l12 20L49 7l20 36H48L37 29 25 43Z" fill="currentColor"/><path d="M27 43 48 27 69 43H52L46 37 38 43Z" fill="#fff"/></svg></span><span>MiniCamp<small>OUTDOOR &amp; CAMPING</small></span></a><nav class="links"><a href="index.html">Home</a><a href="#catalog">Products</a><a href="index.html#about">About Us</a><a class="btn" href="index.html#contact">Request a Quote ↗</a></nav></div></header>
 <main>
-<div class="hero"><div class="container"><span class="eyebrow">MiniCamp Outdoor · Product Range 2027</span><h1>Practical gear for<br>every outdoor journey.</h1><p>Explore our seven product categories. Browse the current catalog models or tell us what your business needs. We can coordinate product sourcing and quotations for your market.</p><a class="btn" href="index.html#contact">Discuss Your Requirements ↗</a></div></div>
+<div class="hero"><div class="container"><span class="eyebrow">MiniCamp Outdoor · Product Range 2027</span><h1>Practical gear for<br>every outdoor journey.</h1><p>Explore our eight product categories. Browse the current catalog models or tell us what your business needs. We can coordinate product sourcing and quotations for your market.</p><a class="btn" href="index.html#contact">Discuss Your Requirements ↗</a></div></div>
 <div class="container" id="catalog">
 <nav class="jump">
 <a href="#furniture">Camping Furniture</a><a href="#wagons-storage">Camping Wagons &amp; Storage</a><a href="#tents-canopies">Tents &amp; Canopies</a><a href="#coolers">Coolers &amp; Insulation</a><a href="#stoves">Outdoor Stoves &amp; Burners</a><a href="#water">Water Filtration</a><a href="#lighting">Outdoor Lighting</a><a href="#other-products">Other Products</a>
@@ -44,11 +68,36 @@ footer{background:#102e25;color:#dce7dd;padding:34px 0;text-align:center;font-si
 <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1504851149312-7a075b496cc7?auto=format&fit=crop&w=900&q=85" alt="Cooler bag at a campsite"><div class="card-body"><span class="code">MC-I01</span><h3>18L Insulated Cooler Bag</h3><p>600D Oxford + EPE foam + PEVA aluminum foil insulation. Multiple color options listed in the catalog.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
 <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Outdoor picnic"><div class="card-body"><span class="code">MC-I02 – MC-I03</span><h3>Hard Cooler Boxes</h3><p>Hard cooler box models, including a 22L option. Other size options can be discussed for OEM/ODM inquiries.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
 </div></section>
-<section class="category" id="stoves"><div class="section-head"><div><span class="eyebrow">05 · Outdoor cooking</span><h2>Outdoor Stoves &amp; Burners</h2></div><p>Compact outdoor cooking equipment for different fuel and cooking applications.</p></div><div class="grid">
-<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?auto=format&fit=crop&w=900&q=85" alt="Compact portable outdoor stove"><div class="card-body"><span class="code">MC-S01</span><h3>Portable Alcohol Stove</h3><p>Body Ø5.4×4.2 cm · Total height 7.3 cm · Approx. 50 ml capacity · Magnesium-aluminum alloy body with copper tube.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
-<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?auto=format&fit=crop&w=900&q=85" alt="Outdoor burner"><div class="card-body"><span class="code">MC-S02</span><h3>Windproof Outdoor Burner</h3><p>33×25.5×9 cm · 5,500W · Stainless steel and copper construction, with windproof and overpressure protection features.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
-<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?auto=format&fit=crop&w=900&q=85" alt="Multi-burner outdoor stove"><div class="card-body"><span class="code">MC-S03</span><h3>Dual-Fuel Outdoor Stove</h3><p>12,800W · Compatible with cassette gas and canister gas · Includes two adapters and a dedicated storage case.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
-</div></section>
+<section class="category stove-feature" id="stoves">
+<div class="section-head"><div><span class="eyebrow">05 · Outdoor cooking</span><h2>Outdoor Stoves &amp; Burners</h2></div><p>Compact cooking equipment for tea, coffee and outdoor moments.</p></div>
+<div class="stove-showcase">
+  <div class="stove-visual">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Portable outdoor cooking setup">
+    <div class="stove-thumbs"><span class="thumb-label">Silver</span><span class="thumb-label">Copper</span><span class="thumb-label">Gold</span></div>
+  </div>
+  <div class="stove-copy">
+    <span class="code">FEATURED PRODUCT</span>
+    <h3>Portable Alcohol Stove</h3>
+    <p class="stove-lead">A compact portable stove designed for tea and coffee moments outdoors. Small and lightweight, it is easy to pack for camping, travel and outdoor leisure.</p>
+    <div class="color-options"><span><i class="swatch silver"></i>Silver</span><span><i class="swatch copper"></i>Copper</span><span><i class="swatch gold"></i>Gold</span></div>
+    <div class="stove-benefits">
+      <div><b>Compact Design</b><small>Small size, easy to carry</small></div>
+      <div><b>Three Colors</b><small>Silver, copper and gold</small></div>
+      <div><b>Tea &amp; Coffee</b><small>For outdoor leisure moments</small></div>
+      <div><b>Wholesale Inquiry</b><small>OEM and private label discussion</small></div>
+    </div>
+    <a class="btn" href="index.html#contact">Request a Quote ↗</a>
+  </div>
+</div>
+<div class="stove-scene">
+  <div><span class="eyebrow">MADE FOR OUTDOOR MOMENTS</span><h3>Enjoy tea time, wherever the journey takes you.</h3><p>Ask us about product details, packaging, order quantities and customization options. We will confirm specifications and availability based on your requirements.</p></div>
+  <img loading="lazy" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Peaceful outdoor camping scene">
+</div>
+<div class="grid stove-other">
+<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Windproof outdoor burner"><div class="card-body"><span class="code">MC-S02</span><h3>Windproof Outdoor Burner</h3><p>Outdoor burner model. Contact us for model-level specifications, availability and quotation.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
+<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Dual-fuel outdoor stove"><div class="card-body"><span class="code">MC-S03</span><h3>Dual-Fuel Outdoor Stove</h3><p>Outdoor stove model. Contact us for model-level specifications, compatibility and quotation.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
+</div>
+</section>
 <section class="category" id="water"><div class="section-head"><div><span class="eyebrow">06 · Hydration</span><h2>Water Filtration</h2></div><p>Portable water filtration products for outdoor and travel applications.</p></div><div class="grid">
 <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Outdoor water filtration"><div class="card-body"><span class="code">MC-WF01 – MC-WF02</span><h3>1L Filter Bottles</h3><p>1L capacity · Ceramic membrane + NMC + carbon fiber filtration · Catalog-listed flow rates of 0.4–0.5 L/min.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
 <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Portable water filter"><div class="card-body"><span class="code">MC-WF03 – MC-WF04</span><h3>Compact Portable Filters</h3><p>Compact filter units with hollow-fiber or fiber-membrane configurations. Ask us for model-level specifications.</p><a class="ask" href="index.html#contact">Request a Quote ↗</a></div></article>
