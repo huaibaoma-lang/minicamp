@@ -1,7 +1,93 @@
 {
-  "_instructions": "Add one entry per SKU. Use filenames only (not paths). Additional images go in /images and videos go in /videos. Do not add or replace the existing *-main image here.",
-  "MC-S01": {
-    "images": [],
+  "MC-I01": {
+    "images": [
+      "mc-i01-01.jpg",
+      "mc-i01-02.png"
+    ],
+    "videos": [
+      "mc-i01-01.mp4"
+    ]
+  },
+  "MC-I02": {
+    "images": [
+      "mc-i02-01.png"
+    ],
     "videos": []
+  },
+  "MC-L01": {
+    "images": [
+      "mc-l01-01.png",
+      "mc-l01-02.png"
+    ],
+    "videos": [
+      "mc-l01-01.mp4"
+    ]
+  },
+  "MC-L02": {
+    "images": [
+      "mc-l02-01.png",
+      "mc-l02-02.png"
+    ],
+    "videos": []
+  },
+  "MC-L03": {
+    "images": [
+      "mc-l03-01.jpg",
+      "mc-l03-02.jpg",
+      "mc-l03-03.jpg"
+    ],
+    "videos": []
+  },
+  "MC-S01": {
+    "images": [
+      "mc-s01-01.png"
+    ],
+    "videos": []
+  },
+  "MC-S02": {
+    "images": [],
+    "videos": [
+      "mc-s02-01.mp4"
+    ]
+  },
+  "MC-S03": {
+    "images": [
+      "mc-s03-01.png",
+      "mc-s03-02.png"
+    ],
+    "videos": [
+      "mc-s03-01.mp4"
+    ]
+  },
+  "MC-W01": {
+    "images": [
+      "mc-w01-01.png",
+      "mc-w01-02.png"
+    ],
+    "videos": []
+  },
+  "MC-WF01": {
+    "images": [],
+    "videos": [
+      "mc-wf01-01.mp4"
+    ]
+  },
+  "MC-WF02": {
+    "images": [],
+    "videos": [
+      "mc-wf02-01.mp4"
+    ]
+  },
+  "MC-WF03": {
+    "images": [],
+    "videos": [
+      "mc-wf03-01.mp4"
+    ]
+  },
+  "MC-WF04": {
+    "images": [],
+    "videos": [
+      "mc-wf04-01.mp4"
+    ]
   }
 }
