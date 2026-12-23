@@ -1,0 +1,7 @@
+{
+  "_instructions": "Add one entry per SKU. Use filenames only (not paths). Additional images go in /images and videos go in /videos. Do not add or replace the existing *-main image here.",
+  "MC-S01": {
+    "images": [],
+    "videos": []
+  }
+}
