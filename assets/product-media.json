@@ -89,5 +89,35 @@
     "videos": [
       "mc-wf04-01.mp4"
     ]
+  },
+  "MC-T01": {
+    "images": [
+      "mc-t01-01.png"
+    ],
+    "videos": []
+  },
+  "MC-T02": {
+    "images": [
+      "mc-t02-01.png"
+    ],
+    "videos": []
+  },
+  "MC-T03": {
+    "images": [
+      "mc-t03-01.png"
+    ],
+    "videos": []
+  },
+  "MC-T04": {
+    "images": [
+      "mc-t04-01.png"
+    ],
+    "videos": []
+  },
+  "MC-ST01": {
+    "images": [
+      "mc-st01-01.png"
+    ],
+    "videos": []
   }
 }
