@@ -127,7 +127,7 @@
     dialog.appendChild(inner);
     document.body.appendChild(dialog);
     const openLarge=()=>{large.src=sources[active].src;large.alt=sources[active].alt;if(typeof dialog.showModal==="function")dialog.showModal();};
-    zoom.addEventListener("click",openLarge);
+    zoom.addEventListener("click",event=>{event.stopPropagation();openLarge()});
     stage.addEventListener("click",openLarge);
     close.addEventListener("click",()=>dialog.close());
     dialog.addEventListener("click",event=>{if(event.target===dialog)dialog.close()});
