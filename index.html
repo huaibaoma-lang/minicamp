@@ -57,6 +57,34 @@ html.intro-active,html.intro-active body{overflow:hidden}
 @media(max-width:640px){#brandIntro{padding:23px 21px}#brandIntro:before{background-position:58% center}#brandIntro:after{background:linear-gradient(90deg,rgba(10,29,23,.82),rgba(10,29,23,.55)),linear-gradient(0deg,rgba(8,24,19,.62),transparent 70%)}.intro-top{margin-bottom:clamp(48px,10vh,80px)}.intro-kicker{font-size:9px;letter-spacing:.12em}.intro-title{font-size:clamp(43px,12vw,60px);margin:18px 0 14px}.intro-description{font-size:14px}.intro-subline{font-size:11px;line-height:1.6}.intro-benefits{display:grid;grid-template-columns:1fr;gap:8px;margin-top:25px}.intro-benefit{padding:9px 11px}.intro-bottom{align-items:flex-start;flex-direction:column;margin-top:38px}.intro-timer{text-align:left}.intro-progress{width:min(240px,65vw)}.intro-enter{width:100%}}
 @media(prefers-reduced-motion:reduce){#brandIntro,#brandIntro.is-leaving,.intro-enter{transition:none}.intro-progress span{animation:none;transform:scaleX(1)}}
 
+
+/* V2: cinematic background and staged motion */
+#brandIntro:before{
+ background-image:url("https://images.unsplash.com/photo-1760715650044-4e588c2dd2e2?auto=format&fit=crop&fm=jpg&q=85&w=2400");
+ background-position:center 55%;
+ transform:scale(1.04);
+ animation:introKenBurns 10s cubic-bezier(.2,.65,.3,1) forwards;
+}
+#brandIntro .intro-top{opacity:0;animation:introRise .75s .12s ease-out forwards}
+#brandIntro .intro-eyebrow{opacity:0;animation:introRise .7s .35s ease-out forwards}
+#brandIntro .intro-title{opacity:0;animation:introRise .85s .52s cubic-bezier(.2,.7,.2,1) forwards}
+#brandIntro .intro-description{opacity:0;animation:introRise .75s .95s ease-out forwards}
+#brandIntro .intro-subline{opacity:0;animation:introRise .75s 1.2s ease-out forwards}
+#brandIntro .intro-benefit{opacity:0;animation:introRise .65s ease-out forwards}
+#brandIntro .intro-benefit:nth-child(1){animation-delay:1.48s}
+#brandIntro .intro-benefit:nth-child(2){animation-delay:1.66s}
+#brandIntro .intro-benefit:nth-child(3){animation-delay:1.84s}
+#brandIntro .intro-bottom{opacity:0;animation:introRise .7s 1.65s ease-out forwards}
+#brandIntro .intro-enter{animation:introButtonPulse 3.2s 2.4s ease-in-out infinite}
+@keyframes introKenBurns{from{transform:scale(1.04)}to{transform:scale(1.13)}}
+@keyframes introRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes introButtonPulse{0%,100%{box-shadow:0 0 0 0 rgba(241,238,227,0)}50%{box-shadow:0 0 0 7px rgba(241,238,227,.13)}}
+@media(prefers-reduced-motion:reduce){
+ #brandIntro:before{animation:none;transform:scale(1)}
+ #brandIntro .intro-top,#brandIntro .intro-eyebrow,#brandIntro .intro-title,#brandIntro .intro-description,#brandIntro .intro-subline,#brandIntro .intro-benefit,#brandIntro .intro-bottom{opacity:1;animation:none;transform:none}
+ #brandIntro .intro-enter{animation:none}
+}
+
 </style>
 </head>
 <body>
