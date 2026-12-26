@@ -26,6 +26,8 @@ body.category-filtered .hero h1{margin-top:8px}
 .category-section .grid{padding:18px 0 0;gap:20px}
 .category-section .card{background:#fff;border:1px solid #e7ebe4;border-radius:11px;box-shadow:0 5px 18px rgba(24,61,50,.035);transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;opacity:0;transform:translateY(18px)}
 .category-section .card.is-visible{opacity:1;transform:translateY(0)}
+/* Keep all product cards visible in the full catalog view (no category hash). */
+body:not(.category-filtered) .category-section .card{opacity:1;transform:translateY(0)}
 .category-section .card:hover{transform:translateY(-7px);box-shadow:0 16px 34px rgba(24,61,50,.12);border-color:#cbd8cc}
 .category-section .product-card-image{height:230px;background:linear-gradient(145deg,#f5f6f1,#fff);padding:17px;transition:transform .55s ease}
 .category-section .card:hover .product-card-image{transform:scale(1.035)}
