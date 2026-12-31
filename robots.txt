@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://minicamp.loc.cc/sitemap.xml
+Sitemap: https://minicamp.loc.cc/sitemap-1.xml
