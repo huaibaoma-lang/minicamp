@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://minicamp.loc.cc/</loc></url>
   <url><loc>https://minicamp.loc.cc/products</loc></url>
+  <url><loc>https://minicamp.loc.cc/products/furniture</loc></url>
+  <url><loc>https://minicamp.loc.cc/products/wagons-storage</loc></url>
+  <url><loc>https://minicamp.loc.cc/products/coolers</loc></url>
+  <url><loc>https://minicamp.loc.cc/products/stoves</loc></url>
+  <url><loc>https://minicamp.loc.cc/products/water</loc></url>
+  <url><loc>https://minicamp.loc.cc/products/lighting</loc></url>
   <url><loc>https://minicamp.loc.cc/products/mc-c01</loc></url>
   <url><loc>https://minicamp.loc.cc/products/mc-c02</loc></url>
   <url><loc>https://minicamp.loc.cc/products/mc-c03</loc></url>
@@ -38,4 +44,6 @@
   <url><loc>https://minicamp.loc.cc/products/mc-l01</loc></url>
   <url><loc>https://minicamp.loc.cc/products/mc-l02</loc></url>
   <url><loc>https://minicamp.loc.cc/products/mc-l03</loc></url>
+  <url><loc>https://minicamp.loc.cc/wholesale</loc></url>
+  <url><loc>https://minicamp.loc.cc/about</loc></url>
 </urlset>
